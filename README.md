@@ -1,4 +1,4 @@
-ndroid TV Box Pack/Unpack Toolkit
+Android TV Box Pack/Unpack Toolkit
 About
 
 Tools for unpacking, modifying, and repacking Android TV Box firmware packages (usually .zip or .img files containing system partitions). Supports common box brands like Xiaomi Mi Box, NVIDIA Shield, Amazon Fire TV, and generic ARM64 boxes.
